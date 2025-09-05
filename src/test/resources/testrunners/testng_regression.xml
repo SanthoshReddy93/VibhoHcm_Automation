@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Vibhohcm App Test Regression Suite" thread-count="4"
+	parallel="tests" verbose="4">
+	<listeners>
+		<listener class-name="vibho.qa.vibhohcm.listeners.TestAllureListener" />
+		<listener class-name="vibho.qa.vibhohcm.listeners.ExtentReportListener"/>
+		<listener class-name="vibho.qa.vibhohcm.listeners.AnnotationTransformer" />
+	</listeners>
+	<test name="Admin Add Employee Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminAddEmployeePageTest" />
+		</classes>
+	</test>
+	<test name="Admin Assets Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminAssetsPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Claim Types Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminClaimTypesPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Client Management Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminClientManagementPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Client Managers Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminClientManagersPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Components Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminComponentsPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Designation Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminDesignationPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Eco System Practice Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminEcoSystemPracticePageTest" />
+		</classes>
+	</test>
+	<test name="Admin Employee Annual Performace Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminEmployeeAnnualPerformacePageTest" />
+		</classes>
+	</test>
+	<test name="Admin Employee Checks Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminEmployeeChecksPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Employee Documents Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminEmployeeDocumentsPageTest" />
+		</classes>
+	</test>
+	<test name="AdminEmployee Payroll Details Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminEmployeePayrollDetailsPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Home Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminHomePageTest" />
+		</classes>
+	</test>
+	<test name="Admin Identification type Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminIdentificationTypePageTest" />
+		</classes>
+	</test>
+	<test name="Admin Leaves Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminLeavesPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Leave Types Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminLeaveTypesPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Maintenance Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminMaintenancePageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Nature Of Business Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminNatureOfBusinessPageTest" />
+		</classes>
+	</test>
+	
+	<!--
+	<test name="Admin Notifications Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminNotificationsPageTest" />
+		</classes>
+	</test> 
+	-->
+	
+	
+	<test name="Admin Recruitment Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminRecruitmentPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Role Management Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminRoleManagementPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Update Employee Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminUpdateEmployeePageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Work Orders Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminWorkOrdersPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Employee Reset Password Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.EmployeeResetPasswordPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Login Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.LoginPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Claims Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminClaimsPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Attendance Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminAttendancePageTest" />
+		</classes>
+	</test>
+	<test name="Admin FreezeTimesheet Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminFreezeTimesheetPageTest" />
+		</classes>
+	</test>
+	<test name="Admin LeavesHistory Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminLeavesHistoryPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin PublicHolidays Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminPublicHolidaysPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reasnos Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReasnosPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Regularization Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminRegularizationPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Resignations Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminResignationsPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Timesheet Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminTimesheetPageTest" />
+		</classes>
+	</test>
+	<test name="Admin WorkFromHomeHistory Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminWorkFromHomeHistoryPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Templates  Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AminTemplatesPageTest" />
+		</classes>
+	</test>
+	<test name="Admin CRM Lead  Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminCRMLeadPageTest" />
+		</classes>
+	</test>
+	<test name="Admin CRM Accounting Recurring Invoice  Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminCRMAccountingRecurringInvoicePageTest" />
+		</classes>
+	</test>
+	<test name="Admin CRM Accounting Quotes page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminCRMAccountingQuotespageTest" />
+		</classes>
+	</test>
+	<test name="Admin CRM Accounting Invoice Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminCRMAccountingInvoicePageTest" />
+		</classes>
+	</test>
+	<test name="Admin CRM Accounting Expenses Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminCRMAccountingExpensesPageTest" />
+		</classes>
+	</test>
+	<test name="Admin CRM Accounting Customers Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminCRMAccountingCustomersPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Support Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminSupportPageTest" />
+		</classes>
+	</test>
+	
+	<test name="Admin Pay Runs Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminPayRunsPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Payroll Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminPayrollPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports claims Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsClaimsReportsPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports recruitment company Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsCompanyPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports recruitment Job Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsJobsPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports recruitment job status Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsJobStatusPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Attendance Absent Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsAttendanceAbsentPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Attendance Muster Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsAttendanceMusterPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Attendance Regularization Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsAttendanceRegularizationPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Attendance Summery Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsAttendanceSummeryPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Employee CTC Details Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsEmployeeCTCDetailsPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports EPF Summary Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsEPFSummaryPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports PTSummary Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsPTSummaryPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports PT Monthly Statement Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsPTMonthlyStatementPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Pay Summary Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsPaySummaryPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Employee Monthly Salary Statement Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsEmployeeMonthlySalaryStatementPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Leave Availed And Balance Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsLeaveAvailedAndBalancePageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Leave Availed Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsLeaveAvailedPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Leave Balances Page Test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsLeaveBalancesPageTest" />
+		</classes>
+	</test>
+	<test name="Admin Reports Leave Closing Balance PageT est">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.AdminReportsLeaveClosingBalancePageTest" />
+		</classes>
+	</test>
+</suite>

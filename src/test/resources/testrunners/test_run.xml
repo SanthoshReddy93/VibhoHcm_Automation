@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Vibhohcm App Test Regression Suite" thread-count="1"
+	parallel="tests" verbose="1">
+	<listeners>
+		<listener class-name="vibho.qa.vibhohcm.listeners.TestAllureListener"/>
+		<listener class-name="vibho.qa.vibhohcm.listeners.ExtentReportListener"/>
+		<listener class-name="vibho.qa.vibhohcm.listeners.AnnotationTransformer"/>
+	</listeners>
+	
+	<test name="employee user employee Leaves page test">
+		<classes>
+			<class name="vibho.qa.vibhohcm.tests.EmployeeLeavesPageTest" />
+		</classes>
+	</test>
+	
+</suite>
